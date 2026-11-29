@@ -25,6 +25,9 @@
   <a href="https://www.linkedin.com/in/mustafa-alsalhi-b00473409/" target="_blank">
     <img src="https://img.shields.io/badge/LINKEDIN-MUSTAFA_ALSALHI-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn: Mustafa Alsalhi" />
   </a>
+  <a href="https://wa.me/967776780551" target="_blank">
+    <img src="https://img.shields.io/badge/WHATSAPP-%2B967_776_780_551-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp: +967 776 780 551" />
+  </a>
   <a href="mailto:mustafaalsalhi062@gmail.com">
     <img src="https://img.shields.io/badge/EMAIL-MUSTAFAALSALHI062@GMAIL.COM-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email: mustafaalsalhi062@gmail.com" />
   </a>
