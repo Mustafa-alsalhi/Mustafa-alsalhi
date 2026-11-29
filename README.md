@@ -1,69 +1,71 @@
 <div align="center">
 
-<!-- Animated macOS Terminal Profile Card -->
+<!-- بطاقة الطرفية المتحركة -->
 <a href="https://github.com/Mustafa-alsalhi">
-  <img src="./profile-card.svg" alt="Mustafa Mohammed Yaseen Saleh — Terminal Profile Card" width="100%" />
+  <img src="./profile-card.svg" alt="مصطفى محمد ياسين صالح — بطاقة المطور" width="100%" />
 </a>
 
 <br /><br />
 
-<!-- Animated Role Subtitle -->
+<!-- العنوان الفرعي المتحرك -->
 <a href="https://github.com/Mustafa-alsalhi">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=3200&pause=1000&color=0D9488&center=true&vCenter=true&width=820&lines=Full+Stack+Software+Developer+(.NET+%26+Angular);Mobile+App+Developer+(Flutter);Clean+Architecture+%26+Enterprise+Systems;AI+%26+Prompt+Engineering" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Cairo&weight=700&size=21&duration=3200&pause=1000&color=0D9488&center=true&vCenter=true&width=820&lines=%D9%85%D8%B7%D9%88%D8%B1+%D8%A8%D8%B1%D9%85%D8%AC%D9%8A%D8%A7%D8%AA+%D9%85%D8%AA%D9%83%D8%A7%D9%85%D9%84+Full+Stack+(.NET+%26+Angular);%D9%85%D8%B7%D9%88%D8%B1+%D8%AA%D8%B7%D8%A8%D9%8A%D9%82%D8%A7%D8%AA+%D8%A7%D9%84%D9%85%D9%88%D8%A8%D8%A7%D9%8A%D9%84+(Flutter);%D8%A7%D9%84%D9%85%D8%B9%D9%85%D8%A7%D8%B1%D9%8A%D8%A9+%D8%A7%D9%84%D9%86%D8%B8%D9%8A%D9%81%D8%A9+%D9%88%D8%A7%D9%84%D8%A3%D9%86%D8%B8%D9%85%D8%A9+%D8%A7%D9%84%D9%85%D8%A4%D8%B3%D8%B3%D9%8A%D8%A9;%D8%A7%D9%84%D8%B0%D9%83%D8%A7%D8%A1+%D8%A7%D9%84%D8%A7%D8%B5%D8%B7%D9%86%D8%A7%D8%B9%D9%8A+%D9%88%D9%87%D9%86%D8%AF%D8%B3%D8%A9+%D8%A7%D9%84%D8%A3%D9%88%D8%A7%D9%85%D8%B1+(AI)" alt="Typing SVG" />
 </a>
 
 <br />
 
-<!-- Identity & Contact Badges -->
+<!-- شارات الهوية والتواصل -->
 <p>
-  <img src="https://img.shields.io/badge/DEGREE-B.SC._INFORMATION_TECHNOLOGY-6f42c1?style=for-the-badge&logo=academia&logoColor=white" alt="Degree: B.Sc. Information Technology" />
-  <img src="https://img.shields.io/badge/LOCATION-YEMEN_🇾🇪-198754?style=for-the-badge" alt="Location: Yemen" />
-  <img src="https://img.shields.io/badge/STATUS-AVAILABLE_FOR_HIRE-0dcaf0?style=for-the-badge" alt="Status: Available for Hire" />
+  <img src="https://img.shields.io/badge/%D8%A7%D9%84%D9%85%D8%A4%D9%87%D9%84-%D8%A8%D9%83%D8%A7%D9%84%D9%88%D8%B1%D9%8A%D9%88%D8%B3_%D8%AA%D9%82%D9%86%D9%8A%D8%A9_%D9%85%D8%B9%D9%84%D9%88%D9%85%D8%A7%D8%AA-6f42c1?style=for-the-badge&logo=academia&logoColor=white" alt="المؤهل: بكالوريوس تقنية معلومات" />
+  <img src="https://img.shields.io/badge/%D8%A7%D9%84%D9%85%D9%88%D9%82%D8%B9-%D8%A7%D9%84%D9%8A%D9%85%D9%86_%F0%9F%87%BE%F0%9F%87%AA-198754?style=for-the-badge" alt="الموقع: اليمن" />
+  <img src="https://img.shields.io/badge/%D8%A7%D9%84%D8%AD%D8%A7%D9%84%D8%A9-%D9%85%D8%AA%D8%A7%D8%AD_%D9%84%D9%84%D8%B9%D9%85%D9%84-0dcaf0?style=for-the-badge&logoColor=white" alt="الحالة: متاح للعمل" />
 </p>
 
 <p>
   <a href="https://www.linkedin.com/in/mustafa-alsalhi-b00473409" target="_blank">
-    <img src="https://img.shields.io/badge/LINKEDIN-MUSTAFA_ALSALHI-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn: Mustafa Alsalhi" />
+    <img src="https://img.shields.io/badge/%D9%84%D9%8A%D9%86%D9%83%D8%AF%D8%A5%D9%86-%D9%85%D8%B5%D8%B7%D9%81%D9%89_%D8%A7%D9%84%D8%B5%D8%A7%D9%84%D8%AD%D9%8A-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="لينكدإن: مصطفى الصالحي" />
   </a>
   <a href="mailto:mustafaalsalhi062@gmail.com">
-    <img src="https://img.shields.io/badge/EMAIL-MUSTAFAALSALHI062@GMAIL.COM-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email: mustafaalsalhi062@gmail.com" />
+    <img src="https://img.shields.io/badge/%D8%A7%D9%84%D8%A8%D8%B1%D9%8A%D8%AF-MUSTAFAALSALHI062@GMAIL.COM-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="البريد الإلكتروني: mustafaalsalhi062@gmail.com" />
   </a>
 </p>
 
-<!-- Live GitHub Metrics -->
+<!-- مؤشرات GitHub الحية -->
 <p>
-  <img src="https://komarev.com/ghpvc/?username=Mustafa-alsalhi&label=PROFILE%20VIEWS&color=0e75b6&style=for-the-badge" alt="Profile Views" />
-  <img src="https://img.shields.io/github/followers/Mustafa-alsalhi?label=FOLLOWERS&style=for-the-badge&logo=github&color=238636" alt="GitHub Followers" />
-  <img src="https://img.shields.io/github/stars/Mustafa-alsalhi?affiliations=OWNER%2CCOLLABORATOR&label=STARS&style=for-the-badge&logo=github&color=f59e0b" alt="GitHub Stars" />
+  <img src="https://komarev.com/ghpvc/?username=Mustafa-alsalhi&label=%D9%85%D8%B4%D8%A7%D9%87%D8%AF%D8%A7%D8%AA+%D8%A7%D9%84%D9%85%D9%84%D9%81&color=0e75b6&style=for-the-badge" alt="مشاهدات الملف" />
+  <img src="https://img.shields.io/github/followers/Mustafa-alsalhi?label=%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%A8%D8%B9%D9%88%D9%86&style=for-the-badge&logo=github&color=238636" alt="المتابعون" />
+  <img src="https://img.shields.io/github/stars/Mustafa-alsalhi?affiliations=OWNER%2CCOLLABORATOR&label=%D8%A7%D9%84%D9%86%D8%AC%D9%88%D9%85&style=for-the-badge&logo=github&color=f59e0b" alt="النجوم" />
 </p>
 
 </div>
 
 ---
 
-<div align="center">
+<div align="center" dir="rtl">
 
-### 🧭 Engineering Philosophy
+### 🧭 الفلسفة الهندسية
 
-> **Designing resilient, multi-tenant enterprise software where Clean Architecture, domain-driven modeling, and high-craft UI/UX converge.**  
-> Specialized in building production-grade **.NET Core** backends, **Angular** enterprise dashboards, and **Flutter** cross-platform mobile ecosystems.
+> **تصميم وبناء أنظمة مؤسسية مرنة وقابلة للتوسع، حيث تلتقي المعمارية النظيفة (Clean Architecture) مع نمذجة الأعمال الدقيقة وتجربة المستخدم الاحترافية.**  
+> متخصص في بناء الواجهات الخلفية المؤسسية عبر **.NET Core**، ولوحات التحكم المتقدمة عبر **Angular**، وتطبيقات الهواتف الذكية عبر **Flutter**.
 
 </div>
 
 ---
 
-## 🏗️ Featured Enterprise Projects
+<div dir="rtl">
 
-<table>
+## 🏗️ أبرز المشاريع المؤسسية
+
+<table dir="rtl">
   <tr>
     <td width="100%" valign="top">
-      <h3>1. 🏭 FactoryFlow ERP — Multi-Tenant Industrial Resource Planning</h3>
+      <h3>1. 🏭 نظام FactoryFlow ERP — تخطيط موارد المصانع متعدد المستأجرين</h3>
       <p>
-        End-to-end <strong>Multi-Tenant Factory Resource Planning</strong> platform unifying manufacturing workflows, raw material &amp; finished-goods inventory, quality control (QC) checkpoints, and a full <strong>Double-Entry Industrial Accounting</strong> engine.
+        منصة متكاملة لتخطيط موارد المصانع (<strong>Multi-Tenant Factory Resource Planning</strong>) توحّد خطوط الإنتاج، وإدارة مخزون المواد الخام والمنتجات الجاهزة، ونقاط فحص الجودة (QC)، مع محرك <strong>محاسبة صناعية بالقيد المزدوج (Double-Entry)</strong>.
       </p>
       <ul>
-        <li><strong>Architecture Highlights:</strong> Clean Architecture with strict tenant data isolation, CQRS-style service boundaries, audit trails, and automated journal entry posting across production &amp; procurement cycles.</li>
-        <li><strong>Security &amp; Access:</strong> Stateless JWT authentication with granular role-based permissions and tenant-scoped query filters in EF Core 8.</li>
+        <li><strong>أبرز المزايا الهندسية:</strong> مبني على <strong>Clean Architecture</strong> مع عزل صارم لبيانات كل مستأجر، وحدود خدمات واضحة، وسجلات تدقيق (Audit Trails)، وترحيل قيود محاسبية تلقائي عبر دورات الإنتاج والمشتريات.</li>
+        <li><strong>الأمان والصلاحيات:</strong> مصادقة JWT عديمة الحالة مع صلاحيات دقيقة مبنية على الأدوار وفلاتر استعلام تلقائية لكل مستأجر في EF Core 8.</li>
       </ul>
       <p>
         <img src="https://img.shields.io/badge/ASP.NET_Core_8-512BD4?style=flat-square&logo=dotnet&logoColor=white" alt="ASP.NET Core 8" />
@@ -80,13 +82,13 @@
 
   <tr>
     <td width="100%" valign="top">
-      <h3>2. 🚚 Multi-Vendor E-Commerce &amp; Delivery Ecosystem</h3>
+      <h3>2. 🚚 منظومة التجارة الإلكترونية والتوصيل متعددة البائعين</h3>
       <p>
-        Integrated <strong>Web &amp; Mobile</strong> commerce and logistics platform serving multi-vendor stores and restaurants through dedicated <strong>Customer, Vendor, Driver, and Admin</strong> portals.
+        منصة متكاملة للويب والموبايل تخدم المتاجر والمطاعم عبر بوابات مخصصة لكل من: <strong>العميل، التاجر، السائق، والإدارة</strong>.
       </p>
       <ul>
-        <li><strong>Architecture Highlights:</strong> Real-time <strong>Leaflet</strong> geolocation &amp; live route tracking, automated distance-based delivery fee calculation, and unified RESTful APIs powering both Angular web and Flutter mobile clients.</li>
-        <li><strong>Live Deployment:</strong> <a href="https://dependable-benevolence-production-8c3c.up.railway.app" target="_blank"><strong>🚀 View Live Production Demo</strong></a></li>
+        <li><strong>أبرز المزايا الهندسية:</strong> تتبع جغرافي حي للموقع والمسارات عبر <strong>Leaflet</strong>، واحتساب تلقائي لرسوم التوصيل حسب المسافة، وواجهات برمجة تطبيقات موحدة (RESTful APIs) تخدم تطبيق الويب (Angular) وتطبيق الموبايل (Flutter).</li>
+        <li><strong>المعاينة الحية:</strong> <a href="https://dependable-benevolence-production-8c3c.up.railway.app" target="_blank"><strong>🚀 عرض النسخة التجريبية الحية</strong></a></li>
       </ul>
       <p>
         <img src="https://img.shields.io/badge/ASP.NET_Core_8-512BD4?style=flat-square&logo=dotnet&logoColor=white" alt="ASP.NET Core 8" />
@@ -103,13 +105,13 @@
 
   <tr>
     <td width="100%" valign="top">
-      <h3>3. 🏨 HotelPro Management System — Bilingual Hospitality &amp; Tourism ERP</h3>
+      <h3>3. 🏨 نظام HotelPro — إدارة الفنادق والسياحة ثنائي اللغة (AR/EN)</h3>
       <p>
-        Full-featured <strong>Bilingual (AR/EN) Hospitality &amp; Tourism ERP</strong> delivering room &amp; reservation lifecycle management, dynamic seasonal pricing rules, and executive financial dashboards.
+        نظام تخطيط موارد متكامل للضيافة والسياحة (<strong>Hospitality &amp; Tourism ERP</strong>) يدعم إدارة دورة حياة الغرف والحجوزات، والتسعير الموسمي الديناميكي، ولوحات التقارير المالية التنفيذية.
       </p>
       <ul>
-        <li><strong>Architecture Highlights:</strong> Engineered an advanced <strong>RBAC Security Engine</strong> supporting <strong>9 distinct roles &amp; 50+ fine-grained permissions</strong>, backed by automated unit/integration test coverage with xUnit.</li>
-        <li><strong>UX &amp; Localization:</strong> Seamless RTL/LTR switching with Angular Material components tailored for Arabic and English hospitality teams.</li>
+        <li><strong>أبرز المزايا الهندسية:</strong> تطوير محرك أمان وصلاحيات متقدم (<strong>RBAC Security Engine</strong>) يدعم <strong>9 أدوار وظيفية وأكثر من 50 صلاحية دقيقة</strong>، مع تغطية اختبارات آلية باستخدام xUnit.</li>
+        <li><strong>تجربة المستخدم والتعريب:</strong> تبديل سلس بين الاتجاهين RTL/LTR باستخدام Angular Material لخدمة فرق العمل العربية والإنجليزية.</li>
       </ul>
       <p>
         <img src="https://img.shields.io/badge/ASP.NET_Core_10_Web_API-512BD4?style=flat-square&logo=dotnet&logoColor=white" alt="ASP.NET Core 10 Web API" />
@@ -123,13 +125,15 @@
   </tr>
 </table>
 
+</div>
+
 ---
 
-## ⚙️ Core Engineering Stack & Architecture
+<div align="center" dir="rtl">
 
-<div align="center">
+## ⚙️ المكدس التقني والهندسة البرمجية
 
-#### 🔹 Backend &amp; .NET Ecosystem
+#### 🔹 الواجهة الخلفية ومنظومة .NET
 <p>
   <img src="https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white" alt="C#" />
   <img src="https://img.shields.io/badge/ASP.NET_Core-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" alt="ASP.NET Core" />
@@ -138,7 +142,7 @@
   <img src="https://img.shields.io/badge/JWT_Auth-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white" alt="JWT Auth" />
 </p>
 
-#### 🔹 Frontend &amp; Cross-Platform Mobile
+#### 🔹 الواجهة الأمامية وتطبيقات الموبايل
 <p>
   <img src="https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white" alt="Angular" />
   <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
@@ -148,7 +152,7 @@
   <img src="https://img.shields.io/badge/Angular_Material-3F51B5?style=for-the-badge&logo=angular&logoColor=white" alt="Angular Material" />
 </p>
 
-#### 🔹 Databases &amp; ORMs
+#### 🔹 قواعد البيانات وأطر الوصول للبيانات (ORMs)
 <p>
   <img src="https://img.shields.io/badge/Entity_Framework_Core-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" alt="EF Core" />
   <img src="https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white" alt="SQL Server" />
@@ -156,7 +160,7 @@
   <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
 </p>
 
-#### 🔹 Architecture, Testing &amp; DevOps
+#### 🔹 المعمارية، الاختبار، والـ DevOps
 <p>
   <img src="https://img.shields.io/badge/Clean_Architecture-0D9488?style=for-the-badge" alt="Clean Architecture" />
   <img src="https://img.shields.io/badge/RBAC_%26_Multi--Tenancy-6366F1?style=for-the-badge" alt="RBAC and Multi-Tenancy" />
@@ -169,43 +173,42 @@
 
 ---
 
-## 🎓 Certifications &amp; Continuous Learning
+<div align="center" dir="rtl">
 
-<div align="center">
+## 🎓 الشهادات والتعلم المستمر
 
-| Program / Institution | Focus Area |
+| البرنامج / الجهة المانحة | مجال التركيز |
 | :--- | :--- |
-| **🤖 Dubai Centre for AI — One Million Prompters** | Applied AI, Prompt Engineering &amp; LLM Workflows |
-| **🌐 Cisco Networking Academy** | Networking Fundamentals, Routing &amp; Infrastructure |
-| **💻 Mind Luster** | Software Engineering &amp; Applied Web Technologies |
-| **📘 New Skills Institute** | Technical &amp; Professional Development |
+| **🤖 مركز دبي للذكاء الاصطناعي — مبادرة مليون مبرمج ومُوجِّه (One Million Prompters)** | الذكاء الاصطناعي التطبيقي، هندسة الأوامر، وسير عمل النماذج اللغوية |
+| **🌐 أكاديمية سيسكو للشبكات (Cisco Networking Academy)** | أساسيات الشبكات، التوجيه، والبنية التحتية |
+| **💻 منصة Mind Luster** | هندسة البرمجيات وتقنيات الويب التطبيقية |
+| **📘 معهد New Skills Institute** | التطوير التقني والمهني |
 
 </div>
 
 ---
 
-## 📊 GitHub Analytics &amp; Contribution Activity
+<div align="center" dir="rtl">
 
-<div align="center">
+## 📊 إحصائيات GitHub ونشاط المساهمات
 
 <p>
-  <img src="https://github-readme-stats.vercel.app/api?username=Mustafa-alsalhi&show_icons=true&theme=default&hide_border=true&title_color=0d9488&icon_color=0d9488&text_color=334155&bg_color=ffffff" alt="Mustafa Alsalhi GitHub Stats" height="175" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mustafa-alsalhi&layout=compact&theme=default&hide_border=true&title_color=0d9488&text_color=334155&bg_color=ffffff" alt="Top Languages" height="175" />
+  <img src="https://github-readme-stats.vercel.app/api?username=Mustafa-alsalhi&show_icons=true&theme=default&hide_border=true&title_color=0d9488&icon_color=0d9488&text_color=334155&bg_color=ffffff&locale=ar" alt="إحصائيات GitHub" height="175" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mustafa-alsalhi&layout=compact&theme=default&hide_border=true&title_color=0d9488&text_color=334155&bg_color=ffffff&locale=ar" alt="أكثر اللغات استخداماً" height="175" />
 </p>
 
 <p>
-  <img src="https://streak-stats.demolab.com?user=Mustafa-alsalhi&theme=default&hide_border=true&ring=0d9488&fire=0d9488&currStreakLabel=0d9488" alt="GitHub Streak Stats" />
+  <img src="https://streak-stats.demolab.com?user=Mustafa-alsalhi&theme=default&hide_border=true&ring=0d9488&fire=0d9488&currStreakLabel=0d9488&locale=ar" alt="سلسلة المساهمات" />
 </p>
 
 <p>
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Mustafa-alsalhi&theme=minimal&hide_border=true&color=0d9488&line=0d9488&point=0f766e&area=true" alt="Contribution Activity Graph" width="95%" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Mustafa-alsalhi&theme=minimal&hide_border=true&color=0d9488&line=0d9488&point=0f766e&area=true" alt="مخطط نشاط المساهمات" width="95%" />
 </p>
 
 </div>
 
 ---
 
-<div align="center">
-  <sub>Built with precision by <strong>Mustafa Mohammed Yaseen Saleh</strong> · Open to Senior Full Stack &amp; Enterprise Architecture opportunities 🚀</sub>
+<div align="center" dir="rtl">
+  <sub>صُمِّم وبُني بدقة بواسطة <strong>مصطفى محمد ياسين صالح</strong> · متاح لفرص تطوير البرمجيات المتكاملة والأنظمة المؤسسية 🚀</sub>
 </div>
-
