@@ -7,34 +7,34 @@
 
 <br /><br />
 
-<!-- العنوان الفرعي المتحرك -->
+<!-- Animated Role Subtitle -->
 <a href="https://github.com/Mustafa-alsalhi">
-  <img src="https://readme-typing-svg.demolab.com?font=Cairo&weight=700&size=21&duration=3200&pause=1000&color=0D9488&center=true&vCenter=true&width=820&lines=%D9%85%D8%B7%D9%88%D8%B1+%D8%A8%D8%B1%D9%85%D8%AC%D9%8A%D8%A7%D8%AA+%D9%85%D8%AA%D9%83%D8%A7%D9%85%D9%84+Full+Stack+(.NET+%26+Angular);%D9%85%D8%B7%D9%88%D8%B1+%D8%AA%D8%B7%D8%A8%D9%8A%D9%82%D8%A7%D8%AA+%D8%A7%D9%84%D9%85%D9%88%D8%A8%D8%A7%D9%8A%D9%84+(Flutter);%D8%A7%D9%84%D9%85%D8%B9%D9%85%D8%A7%D8%B1%D9%8A%D8%A9+%D8%A7%D9%84%D9%86%D8%B8%D9%8A%D9%81%D8%A9+%D9%88%D8%A7%D9%84%D8%A3%D9%86%D8%B8%D9%85%D8%A9+%D8%A7%D9%84%D9%85%D8%A4%D8%B3%D8%B3%D9%8A%D8%A9;%D8%A7%D9%84%D8%B0%D9%83%D8%A7%D8%A1+%D8%A7%D9%84%D8%A7%D8%B5%D8%B7%D9%86%D8%A7%D8%B9%D9%8A+%D9%88%D9%87%D9%86%D8%AF%D8%B3%D8%A9+%D8%A7%D9%84%D8%A3%D9%88%D8%A7%D9%85%D8%B1+(AI)" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=3200&pause=1000&color=0D9488&center=true&vCenter=true&width=820&lines=Full+Stack+Software+Developer+(.NET+%26+Angular);Mobile+App+Developer+(Flutter);Clean+Architecture+%26+Enterprise+Systems;AI+%26+Prompt+Engineering" alt="Typing SVG" />
 </a>
 
 <br />
 
-<!-- شارات الهوية والتواصل -->
+<!-- Identity & Contact Badges -->
 <p>
-  <img src="https://img.shields.io/badge/%D8%A7%D9%84%D9%85%D8%A4%D9%87%D9%84-%D8%A8%D9%83%D8%A7%D9%84%D9%88%D8%B1%D9%8A%D9%88%D8%B3_%D8%AA%D9%82%D9%86%D9%8A%D8%A9_%D9%85%D8%B9%D9%84%D9%88%D9%85%D8%A7%D8%AA-6f42c1?style=for-the-badge&logo=academia&logoColor=white" alt="المؤهل: بكالوريوس تقنية معلومات" />
-  <img src="https://img.shields.io/badge/%D8%A7%D9%84%D9%85%D9%88%D9%82%D8%B9-%D8%A7%D9%84%D9%8A%D9%85%D9%86_%F0%9F%87%BE%F0%9F%87%AA-198754?style=for-the-badge" alt="الموقع: اليمن" />
-  <img src="https://img.shields.io/badge/%D8%A7%D9%84%D8%AD%D8%A7%D9%84%D8%A9-%D9%85%D8%AA%D8%A7%D8%AD_%D9%84%D9%84%D8%B9%D9%85%D9%84-0dcaf0?style=for-the-badge&logoColor=white" alt="الحالة: متاح للعمل" />
+  <img src="https://img.shields.io/badge/DEGREE-B.SC._INFORMATION_TECHNOLOGY-6f42c1?style=for-the-badge&logo=academia&logoColor=white" alt="Degree: B.Sc. Information Technology" />
+  <img src="https://img.shields.io/badge/LOCATION-YEMEN_🇾🇪-198754?style=for-the-badge" alt="Location: Yemen" />
+  <img src="https://img.shields.io/badge/STATUS-AVAILABLE_FOR_HIRE-0dcaf0?style=for-the-badge&logoColor=white" alt="Status: Available for Hire" />
 </p>
 
 <p>
   <a href="https://www.linkedin.com/in/mustafa-alsalhi-b00473409" target="_blank">
-    <img src="https://img.shields.io/badge/%D9%84%D9%8A%D9%86%D9%83%D8%AF%D8%A5%D9%86-%D9%85%D8%B5%D8%B7%D9%81%D9%89_%D8%A7%D9%84%D8%B5%D8%A7%D9%84%D8%AD%D9%8A-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="لينكدإن: مصطفى الصالحي" />
+    <img src="https://img.shields.io/badge/LINKEDIN-MUSTAFA_ALSALHI-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn: Mustafa Alsalhi" />
   </a>
   <a href="mailto:mustafaalsalhi062@gmail.com">
-    <img src="https://img.shields.io/badge/%D8%A7%D9%84%D8%A8%D8%B1%D9%8A%D8%AF-MUSTAFAALSALHI062@GMAIL.COM-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="البريد الإلكتروني: mustafaalsalhi062@gmail.com" />
+    <img src="https://img.shields.io/badge/EMAIL-MUSTAFAALSALHI062@GMAIL.COM-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email: mustafaalsalhi062@gmail.com" />
   </a>
 </p>
 
-<!-- مؤشرات GitHub الحية -->
+<!-- Live GitHub Metrics -->
 <p>
-  <img src="https://komarev.com/ghpvc/?username=Mustafa-alsalhi&label=%D9%85%D8%B4%D8%A7%D9%87%D8%AF%D8%A7%D8%AA+%D8%A7%D9%84%D9%85%D9%84%D9%81&color=0e75b6&style=for-the-badge" alt="مشاهدات الملف" />
-  <img src="https://img.shields.io/github/followers/Mustafa-alsalhi?label=%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%A8%D8%B9%D9%88%D9%86&style=for-the-badge&logo=github&color=238636" alt="المتابعون" />
-  <img src="https://img.shields.io/github/stars/Mustafa-alsalhi?affiliations=OWNER%2CCOLLABORATOR&label=%D8%A7%D9%84%D9%86%D8%AC%D9%88%D9%85&style=for-the-badge&logo=github&color=f59e0b" alt="النجوم" />
+  <img src="https://komarev.com/ghpvc/?username=Mustafa-alsalhi&label=PROFILE%20VIEWS&color=0e75b6&style=for-the-badge" alt="Profile Views" />
+  <img src="https://img.shields.io/github/followers/Mustafa-alsalhi?label=FOLLOWERS&style=for-the-badge&logo=github&color=238636" alt="GitHub Followers" />
+  <img src="https://img.shields.io/github/stars/Mustafa-alsalhi?affiliations=OWNER%2CCOLLABORATOR&label=STARS&style=for-the-badge&logo=github&color=f59e0b" alt="GitHub Stars" />
 </p>
 
 </div>
