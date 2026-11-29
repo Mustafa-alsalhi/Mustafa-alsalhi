@@ -90,11 +90,11 @@ def image_to_ascii_lines(
 
 
 def build_tspan_block(lines: list[str], x_pos: int = 44, line_height: float = 11.2) -> str:
-    """Format ASCII lines as SVG <tspan> elements."""
+    """Format ASCII lines as SVG <tspan> elements preserving leading spaces."""
     tspans: list[str] = []
     for idx, line in enumerate(lines):
         dy = "0" if idx == 0 else f"{line_height:.1f}"
-        safe_line = escape(line)
+        safe_line = escape(line).replace(" ", "\u00a0")
         tspans.append(f'      <tspan x="{x_pos}" dy="{dy}">{safe_line}</tspan>')
     return "\n".join(tspans)
 
