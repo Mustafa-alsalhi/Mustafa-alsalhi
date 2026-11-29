@@ -132,7 +132,7 @@
     Hi 👋 I'm Mustafa Mohammed Yaseen Saleh
   </text>
   <text x="440" y="140" fill="#2dd4bf" font-family="'SFMono-Regular', Consolas, monospace" font-size="12.5" font-weight="600">
-    Senior Full Stack Software Engineer (.NET Core + Angular + Flutter)
+    Full Stack Software Engineer (.NET Core + Angular + Flutter)
   </text>
 
   <line x1="440" y1="154" x2="1064" y2="154" stroke="#21262d" stroke-width="1" />
